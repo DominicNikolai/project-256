@@ -21,8 +21,11 @@ html {
 body {
   height: 100vh;
   width: 100%;
-  background-image: linear-gradient(to right, #f0f0f0 1px, transparent 1px),
-    linear-gradient(to bottom, #f0f0f0 1px, transparent 1px),
-    radial-gradient(circle 800px at 100% 200px, #d5c5ff, transparent);
-  background-size: 96px 64px, 96px 64px, 100% 100%;
+  background-color: black;
+  background: radial-gradient(
+      ellipse 80% 60% at 50% 0%,
+      rgba(120, 180, 255, 0.25),
+      transparent 70%
+    ),
+    #000000;
 }
